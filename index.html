@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital World Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dark Mode Button -->
+    <button id="themeButton" class="theme-button">
+        🌙
+    </button>
+
+
+    <div class="clock-container">
+
+        <div class="clock-card">
+
+            <h1>Digital World Clock</h1>
+
+            <p class="subtitle">
+                Check the current time around the world
+            </p>
+
+
+            <!-- Location Selection -->
+
+            <div class="location-box">
+
+                <label for="location">
+                    🌍 Select Location
+                </label>
+
+                <select id="location">
+
+                    <option value="Asia/Kolkata">
+                        India 🇮🇳 — Kolkata
+                    </option>
+
+                    <option value="America/New_York">
+                        USA 🇺🇸 — New York
+                    </option>
+
+                    <option value="America/Los_Angeles">
+                        USA 🇺🇸 — Los Angeles
+                    </option>
+
+                    <option value="Europe/London">
+                        UK 🇬🇧 — London
+                    </option>
+
+                    <option value="Europe/Berlin">
+                        Germany 🇩🇪 — Berlin
+                    </option>
+
+                    <option value="Asia/Tokyo">
+                        Japan 🇯🇵 — Tokyo
+                    </option>
+
+                    <option value="Asia/Singapore">
+                        Singapore 🇸🇬 — Singapore
+                    </option>
+
+                    <option value="Australia/Sydney">
+                        Australia 🇦🇺 — Sydney
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Clock -->
+
+            <div class="clock">
+
+                <div id="time">
+                    00:00:00
+                </div>
+
+                <div id="date">
+                    Loading...
+                </div>
+
+            </div>
+
+
+            <!-- Selected Location -->
+
+            <div id="selectedLocation" class="selected-location">
+                India 🇮🇳 — Kolkata
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
